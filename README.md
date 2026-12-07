@@ -10,21 +10,9 @@
 </p>
 
 <p align="center">
-  Full-stack engineer who ships real products: a doctors' network on the Play Store, a skill-learning platform, a community safety map, and AI tooling.<br/>
-  B.E. Computer Science (IoT & CSBT), East Point College of Engineering & Technology, 2026 · two engineering internships.
+  I build and ship full-stack products end to end, from the database and APIs to the mobile app in the store.<br/>
+  B.E. Computer Science (IoT & CSBT) · East Point College of Engineering & Technology · 2026
 </p>
-
----
-
-## ⚡ At a glance
-
-<div align="center">
-
-| 🧑‍💻 Internships | 🚀 Shipped products | ⚛️ Re-renders | 📈 Engagement |
-|:---:|:---:|:---:|:---:|
-| **2** (aurus.ai, Expert Buddy) | **4+** live | **−40%** | **+25%** |
-
-</div>
 
 ---
 
@@ -58,16 +46,58 @@
 
 ---
 
-## 🛠️ Things I've built
+## 🛠️ Featured projects
 
-| Project | What it does | Stack | Link |
-|---|---|---|---|
-| 🩺 **Postings: Doctors Network** | Verified doctor-only network: clinical case discussions, polls, bedside calculators, DMs & groups | React Native · Expo · Django REST · PostgreSQL (Neon) · Cloudinary | [Google Play](https://play.google.com/store/apps/details?id=com.vaidyasarthi.app) |
-| ⚡ **TARK – The Skill Engine** | Roadmap-based skill learning with peer mentors, project milestones and skill rankings. Hundreds of sign-ups | Next.js · Node.js · MongoDB | [tarkapp.me](https://tarkapp.me) |
-| 🛡️ **SafeSpace** | Community-verified incident map with DBSCAN hotspot clustering and real-time alerts | Leaflet · Node.js · Express | [Live](https://safe-space-hub.vercel.app) |
-| ✉️ **CommonGround** | Upload a resume → finds Indian startup founders you share something with → drafts honest cold emails | Next.js · Cloudflare Workers · Zod | [Live](https://commonground-app.vivektarnallya.workers.dev) · [Code](https://github.com/vivekbeast/commonPlatform) |
-| 🏍️ **RideLocker** | Offline-first vehicle document vault with OCR and AI document understanding | React Native · on-device ML | In progress |
-| 📥 **Onebox Email** | Real-time IMAP sync, Elasticsearch search, AI categorisation and RAG-suggested replies | Node.js · Next.js · Elasticsearch · Qdrant · Ollama · Docker | [Code](https://github.com/vivekbeast/onebox-email) |
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://www.vaidyasarthi.app"><img src="https://www.vaidyasarthi.app/assets/app-icon.png" width="56" height="56" align="left" alt="Postings: Doctors Network" /></a>
+      &nbsp;<b><a href="https://www.vaidyasarthi.app">Postings: Doctors Network</a></b><br/>
+      &nbsp;<sub>Live on Google Play</sub>
+      <br clear="left"/><br/>
+      A verified, doctor-only network for Indian doctors and medical students. Clinical case discussions, diagnosis polls, bedside calculators, and DMs and groups that disappear after 24 hours.
+      <br/><br/>
+      <img src="https://img.shields.io/badge/React%20Native-20232a?style=flat-square&logo=react&logoColor=61dafb" /> <img src="https://img.shields.io/badge/Expo-000?style=flat-square&logo=expo&logoColor=white" /> <img src="https://img.shields.io/badge/Django%20REST-092e20?style=flat-square&logo=django&logoColor=white" /> <img src="https://img.shields.io/badge/PostgreSQL-336791?style=flat-square&logo=postgresql&logoColor=white" />
+      <br/><br/>
+      <a href="https://play.google.com/store/apps/details?id=com.vaidyasarthi.app">Google Play</a> · <a href="https://www.vaidyasarthi.app">Website</a>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://www.vaidyasarthi.app/ridelocker/"><img src="https://www.vaidyasarthi.app/ridelocker/icon.png" width="56" height="56" align="left" alt="RideLocker" /></a>
+      &nbsp;<b><a href="https://www.vaidyasarthi.app/ridelocker/">RideLocker</a></b><br/>
+      &nbsp;<sub>Android · offline-first</sub>
+      <br clear="left"/><br/>
+      Keeps your RC, insurance, PUC and licence on your phone and reminds you before they expire. It reads dates from scans on the device and includes an on-device AI assistant. No account, no cloud.
+      <br/><br/>
+      <img src="https://img.shields.io/badge/React%20Native-20232a?style=flat-square&logo=react&logoColor=61dafb" /> <img src="https://img.shields.io/badge/On--device%20OCR-4a35c8?style=flat-square&logo=googlelens&logoColor=white" /> <img src="https://img.shields.io/badge/Local%20LLM-000?style=flat-square&logo=ollama&logoColor=white" />
+      <br/><br/>
+      <a href="https://www.vaidyasarthi.app/ridelocker/">Website</a>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://tarkapp.me"><img src="https://tarkapp.me/favicon.ico" width="56" height="56" align="left" alt="TARK – The Skill Engine" /></a>
+      &nbsp;<b><a href="https://tarkapp.me">TARK – The Skill Engine</a></b><br/>
+      &nbsp;<sub>Live · hundreds of learners signed up</sub>
+      <br clear="left"/><br/>
+      A skill-learning platform built around roadmaps, with peer mentors, project milestones and skill rankings based on what learners actually build.
+      <br/><br/>
+      <img src="https://img.shields.io/badge/Next.js-000?style=flat-square&logo=next.js&logoColor=white" /> <img src="https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=node.js&logoColor=white" /> <img src="https://img.shields.io/badge/MongoDB-47a248?style=flat-square&logo=mongodb&logoColor=white" />
+      <br/><br/>
+      <a href="https://tarkapp.me">tarkapp.me</a>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://safe-space-hub.vercel.app"><img src="https://safe-space-hub.vercel.app/Logo1.png" width="56" height="56" align="left" alt="SafeSpace" /></a>
+      &nbsp;<b><a href="https://safe-space-hub.vercel.app">SafeSpace</a></b><br/>
+      &nbsp;<sub>Live · civic safety map</sub>
+      <br clear="left"/><br/>
+      A community-verified incident map. People report anonymously, neighbours confirm, and DBSCAN clustering highlights recurring hotspots in real time.
+      <br/><br/>
+      <img src="https://img.shields.io/badge/Leaflet-199900?style=flat-square&logo=leaflet&logoColor=white" /> <img src="https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=node.js&logoColor=white" /> <img src="https://img.shields.io/badge/Express-000?style=flat-square&logo=express&logoColor=white" />
+      <br/><br/>
+      <a href="https://safe-space-hub.vercel.app">Live demo</a>
+    </td>
+  </tr>
+</table>
 
 ---
 
@@ -124,6 +154,8 @@
 
 <div align="center">
   <img src="https://streak-stats.demolab.com/?user=vivekbeast&theme=github-dark-blue&hide_border=true&background=0f172a&ring=00d4ff&fire=00ff88&currStreakLabel=00d4ff" alt="GitHub streak" />
+  <br/>
+  <sub>ℹ️ This graph shows my personal projects only. My internship work at aurus.ai and Expert Buddy was committed from company accounts to private repositories, so it doesn't appear here.</sub>
 </div>
 
 ---
